@@ -1,0 +1,20 @@
+# Entornos
+venv/
+.venv/
+~/.venvs/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE / SO
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Salidas generadas por el monitor
+pings.csv
+pings.html
+*.log
